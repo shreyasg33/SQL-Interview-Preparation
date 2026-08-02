@@ -131,17 +131,6 @@ FROM CTE_Name;
 
 ---
 
-# Difference between CTE and Temporary Table
-
-| CTE | Temporary Table |
-|------|-----------------|
-| Exists only during query execution | Exists for the session |
-| No physical storage | Stored in tempdb |
-| Cannot create indexes | Indexes can be created |
-| Best for readability | Best for large ETL processes |
-
----
-
 # Business Examples
 
 ## Example 1
