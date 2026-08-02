@@ -39,7 +39,7 @@ GROUP BY Branch_Name
 HAVING COUNT(Customer_ID) > 100;
 ```
 
-###**CHEATSHEET**
+### CHEATCODE
 
 WHERE filters rows.
 
