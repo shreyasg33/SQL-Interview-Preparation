@@ -19,10 +19,7 @@ To strengthen SQL fundamentals, solve real interview problems, and build busines
 - Window Functions
 - CTE
 - Views
-- CTAS
-- Temporary Tables
-- Stored Procedures
-- Triggers
+
 
 ---
 
