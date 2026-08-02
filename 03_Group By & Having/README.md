@@ -33,7 +33,7 @@ FROM Customers
 GROUP BY Branch_Name
 HAVING COUNT(Customer_ID) > 100;
 
-###CHEATSHEET
+###**CHEATSHEET**
 
 WHERE filters rows.
 
