@@ -16,10 +16,13 @@ Although both WHERE and HAVING are used to filter data, they work at different s
 - Cannot use aggregate functions like SUM(), COUNT(), AVG().
 
 Example:
+```sql
+
 SELECT Customer_Name,
        Account_Balance
 FROM Customers
 WHERE Account_Balance > 50000;
+```
 
 ### HAVING
 
@@ -27,11 +30,14 @@ WHERE Account_Balance > 50000;
 - Can use aggregate functions.
 
 Example:
+
+```sql
 SELECT Branch_Name,
        COUNT(Customer_ID) AS Total_Customers
 FROM Customers
 GROUP BY Branch_Name
 HAVING COUNT(Customer_ID) > 100;
+```
 
 ###**CHEATSHEET**
 
